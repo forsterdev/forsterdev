@@ -39,27 +39,8 @@ Hi! I'm **Nefertary I Forster**, the developer behind **NeferByte**. I enjoy bui
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/forsterdev">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=forsterdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
-  </a>
-  <a href="https://github.com/forsterdev">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=forsterdev&layout=compact&theme=tokyonight&hide_border=true&count_private=true&langs_count=8" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/forsterdev">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=forsterdev&theme=tokyonight&hide_border=true" />
-  </a>
-</div>
-
----
-
 <div align="center">
 
-<sub>Made with ❤️ by Nefertary I Forster · NeferByte</sub>
+<sub>Made with lazy by Nefertary I Forster</sub>
 
 </div>
