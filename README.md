@@ -7,7 +7,7 @@
 
 <br/>
 
-> *"My Grandma is Hero!"*
+> *"What I cannot create, I do not understand" — Richard Feynman*
 
 </div>
 
