@@ -15,10 +15,10 @@
 
 ## About Me
 
-Halo! Saya **Nefertary I Forster**, developer di balik **NeferByte**. Saya suka membangun tool yang praktis, cepat, dan rapi — dari otomasi browser, backend service, sampai aplikasi kecil yang bikin kerjaan harian jadi gampang.
+Hi! I'm **Nefertary I Forster**, the developer behind **NeferByte**. I enjoy building practical, fast, and clean tools — from browser automation and backend services to small apps that make everyday work easier.
 
-- 🔭 Sedang mengerjakan proyek-proyek di **NeferByte**
-- 💬 Tanya soal **PHP, Python, Node.js, browser automation**
+- 🔭 Currently working on projects at **NeferByte**
+- 💬 Ask me about **PHP, Python, Node.js, browser automation**
 - 🌐 Website: [neferbyte.com](https://neferbyte.com)
 
 ---
@@ -42,20 +42,24 @@ Halo! Saya **Nefertary I Forster**, developer di balik **NeferByte**. Saya suka 
 ## GitHub Stats
 
 <div align="center">
+  <a href="https://github.com/forsterdev">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=forsterdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
+  </a>
+  <a href="https://github.com/forsterdev">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=forsterdev&layout=compact&theme=tokyonight&hide_border=true&count_private=true&langs_count=8" />
+  </a>
+</div>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=forsterdev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=forsterdev&layout=compact&theme=tokyonight&hide_border=true&count_private=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=forsterdev&theme=tokyonight&hide_border=true" />
-
+<div align="center">
+  <a href="https://github.com/forsterdev">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=forsterdev&theme=tokyonight&hide_border=true" />
+  </a>
 </div>
 
 ---
 
 <div align="center">
 
-<sub>Dibuat dengan ❤️ oleh Nefertary I Forster · NeferByte</sub>
+<sub>Made with ❤️ by Nefertary I Forster · NeferByte</sub>
 
 </div>
